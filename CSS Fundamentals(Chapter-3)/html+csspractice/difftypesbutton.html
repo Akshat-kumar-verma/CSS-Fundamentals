@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="buttonstyle.css">
+    <style>
+        .subscribe {
+            background-color: rgb(230, 0, 0);
+            color: white;
+            border: none;
+            height: 35px;
+            width: 110px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-right: 15px;
+            transition: opacity 1s;
+        }
+        .subscribe:hover{
+            opacity: 0.7;
+        }
+        .subscribe:active {
+            opacity: 0.5;
+        }
+        .join {
+            height: 35px;
+            width: 60px;
+            color: blue;
+            background-color: white;
+            border-radius: 2px;
+            border-width: 1px;
+            border-color: blue;
+            cursor: progress;
+            margin-right: 15px;
+            transition: background-color 1s color 1s;
+        }
+        .join:hover {
+              background-color: blue ;
+              color:white;
+              
+        }
+        .join:active {
+            opacity: 0.8;
+        }
+        .tweet {
+            height: 27px;
+            width: 65px;
+            border: none;
+            border-radius: 25px;
+            background-color: rgb(0, 145, 255);
+            color: white;
+            font-weight: bold;
+            cursor: grab;
+            
+        }
+        .tweet:hover {
+            box-shadow: 5px 5px 5px 0 rgba(0,0,0, 0.2);
+        }
+        .tweet:active {
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <button class="subscribe">SUBSCRIBE</button>
+
+    <button class="join">Join</button>
+
+    <button class="tweet">Tweet</button>
+</body>
+</html>

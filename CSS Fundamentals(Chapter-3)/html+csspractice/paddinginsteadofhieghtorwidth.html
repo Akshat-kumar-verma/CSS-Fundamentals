@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="buttonstyle.css">
+    <style>
+        .subscribe {
+            background-color: rgb(230, 0, 0);
+            color: white;
+            border: none;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-right: 10px;
+            padding-left: 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-right: 15px;
+            transition: opacity 1s;
+        }
+        .subscribe:hover{
+            opacity: 0.7;
+        }
+        .subscribe:active {
+            opacity: 0.5;
+        }
+        .join {
+            padding-top: 9px;
+            padding-bottom: 9px;
+            padding-right: 18px;
+            padding-left: 18px;
+            color: blue;
+            background-color: white;
+            border-radius: 2px;
+            border-width: 1px;
+            border-color: blue;
+            cursor: crosshair;
+            margin-right: 15px;
+            
+        }
+        .join:hover {
+              background-color: blue ;
+              color:white;
+              transition: background-color 1s , color 1s;
+              
+        }
+        .join:active {
+            opacity: 0.8;
+        }
+        .tweet {
+            padding-top: 9px;
+            padding-bottom: 9px;
+            padding-right: 18px;
+            padding-left: 18px;
+            border: none;
+            border-radius: 25px;
+            background-color: rgb(0, 145, 255);
+            color: white;
+            font-weight: bold;
+            cursor: grab;   
+        }
+        .tweet:hover {
+            box-shadow: 5px 5px 5px 0 rgba(0,0,0, 0.2);
+            
+        }
+        .tweet:active {
+            background-color: rgb(0, 102, 255);
+            transition: background-color 1s ;
+        }
+    </style>
+</head>
+<body>
+    <button class="subscribe">SUBSCRIBE</button>
+
+    <button class="join">Join </button>
+
+    <button class="tweet">Tweet</button>
+</body>
+</html>
